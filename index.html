@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="ExG_I3EwxIlPy76MjM0JjrWL9VXl2DjGlxcTcRsde9c" />
+<title>CJR Game</title>
+<meta name="description" content="CJR Game par Chess online aur bot, Mario 3D, Running, Element Fight, Snake, CJR Monster aur bahut saare game khelo. Chat bhi karo.">
+<meta name="application-name" content="CJR Game">
+<meta name="apple-mobile-web-app-title" content="CJR Game">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b141a">
+<link rel="icon" type="image/png" href="CJR-hub.png">
+<link rel="apple-touch-icon" href="CJR-hub.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CJR Game">
+<meta property="og:title" content="CJR Game">
+<meta property="og:description" content="Chess, Mario 3D, Running, Element Fight, Snake, CJR Monster aur Chat.">
+<meta property="og:image" content="CJR-hub.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"CJR Game","alternateName":"CJR","url":"./",
+"publisher":{"@type":"Organization","name":"CJR Game","logo":{"@type":"ImageObject","url":"CJR-hub.png"}}}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+<body>
+
+<div id="loginScreen">
+  <div class="loginCard">
+    <img src="CJR-hub.png" class="loginLogo" alt="CJR Game">
+    <h1>CJR Game</h1>
+    <p>Chat karo, game khelo, coin kamao</p>
+    <button class="googleBtn" onclick="loginGoogle()">
+      <span class="gIcon">G</span> Google se Login karo
+    </button>
+    <div class="orLine"><span>ya</span></div>
+    <input id="loginEmail" type="email" placeholder="Email">
+    <input id="loginPass" type="password" placeholder="Password">
+    <button class="bigbtn" onclick="loginEmailPass()">Login karo</button>
+    <button class="bigbtn alt" onclick="signupEmailPass()">Naya account banao</button>
+    <p id="loginMsg" class="loginMsg"></p>
+  </div>
+</div>
+
+<div id="appScreen" style="display:none">
+  <div id="ticker" style="display:none"></div>
+  <header id="topBar">
+    <img src="CJR-hub.png" id="topLogo" alt="CJR Game">
+    <b id="appTitle">CJR Game</b>
+    <span class="pill">🪙 <span id="coinBox">0</span></span>
+    <span class="pill">⭐ <span id="levelBox">1</span></span>
+  </header>
+
+  <main>
+    <section id="homePage" class="page"></section>
+    <section id="gamePage" class="page"></section>
+    <section id="profilePage" class="page"></section>
+    <section id="adminPage" class="page"></section>
+    <section id="subPage" class="page"></section>
+  </main>
+
+  <nav id="navBtns">
+    <button id="navHome" onclick="showPage('homePage')"><i>🏠</i>Home</button>
+    <button id="navGame" onclick="showPage('gamePage')"><i>🎮</i>Game</button>
+    <button id="navProfile" onclick="showPage('profilePage')"><i>👤</i>Profile</button>
+    <button id="navAdmin" onclick="showPage('adminPage')" style="display:none"><i>🛡️</i>Admin</button>
+  </nav>
+</div>
+
+<script src="app.js"></script>
+<script src="chat.js"></script>
+<script src="admin.js"></script>
+<script src="chess.js"></script>
+<script src="mario.js"></script>
+<script src="running.js"></script>
+<script src="fight.js"></script>
+<script src="snake.js"></script>
+<script src="monster.js"></script>
+<script src="moregames.js"></script>
+<script type="module" src="firebase.js"></script>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
